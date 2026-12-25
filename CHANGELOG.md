@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.17.6 - 2026-12-26
+
+### Added
+- Allow access from other devices: a new option in Preferences. It is off by default, so Apache, MySQL, and the other services listen on this computer only (127.0.0.1) and Windows Firewall no longer asks about them. Share still works either way.
+- Package updates: when an installed package has a newer version, Loala shows a card when it starts and a dot on the service. Packages are never downloaded on their own; update them with Quick add. Later reminds you next time, and Don't remind me again or the new setting in the Update window turns it off.
+
+### Changed
+- Each MySQL series keeps its own data folder (`data/mysql-<series>`). Switching to a newer series moves the data of the series you used last, keeps a backup for 30 days, and restores it automatically if the upgrade fails. Unsupported switches, such as going back to an older series, are refused with a clear message, and the Switch dialog says beforehand what will happen.
+- Removing the last version of a PostgreSQL or MongoDB series backs up its databases first. A newer series that starts empty offers to restore them.
+- Switching the Node.js or Python version restarts running Dev and Start apps with the new version. Python projects get their `.venv` recreated for that version; if its packages can't be installed, for example offline, the app keeps running with the previous `.venv`.
+- Node.js apps that call `listen(port)` without a host listen on 127.0.0.1 only.
+- Quick add offers PHP builds that are not thread safe (NTS), used by Apache through mod_fcgid and by Nginx. Loala includes `mod_fcgid.so` itself.
+- Updating Loala no longer installs bundled packages again when you already have that package, and keeps your active versions. Composer and Git are replaced only by a newer version.
+- Quick add shows download sizes in MB or KB.
+- Bundled packages: Apache 2.4.72, PHP 8.4.29 (with imagick), MySQL 9.7.4 LTS, Node.js 24.24.0, Python 3.13.17, Composer 2.11.4, Git 2.56.1.
+
+### Fixed
+- Indonesian messages with several parts, such as "Now using … Restarted: …", are translated completely.
+
 ## 1.14.4 - 2026-11-27
 
 ### Added
