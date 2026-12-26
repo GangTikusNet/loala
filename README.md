@@ -18,9 +18,9 @@ configure by hand, and the same folder layout on both operating systems.
 
 ## Features
 
-- **Sites** – every folder in `www` is served at `https://<name>.localhost`, certificate included. A running Node.js or Python app is shown on its site's domain.
-- **Projects** – create WordPress, Laravel, Symfony, Next.js, Nuxt, Vite, Express, FastAPI, Flask or Django in one click with Quick app, or clone from a Git URL. Existing projects, including CodeIgniter, are detected automatically; Node.js and Python apps run from the Sites list.
-- **Versions** – several PHP, MySQL, Node.js and Python versions side by side; install more with Quick add and switch from the menu at any time. MySQL data moves to the new series with a backup, and running Node.js and Python apps restart with the new version.
+- **Sites** – every folder in `www` is served at `https://<name>.localhost`, certificate included. A running Node.js, Python or Rust app is shown on its site's domain.
+- **Projects** – create WordPress, Laravel, Symfony, Next.js, Nuxt, Vite, Express, FastAPI, Flask, Django or Axum (Rust) in one click with Quick app, or clone from a Git URL. Existing projects, including CodeIgniter, are detected automatically; Node.js, Python and Rust apps run from the Sites list, and a Rust project can run several programs at once.
+- **Versions** – several PHP, MySQL, Node.js, Python and Rust versions side by side; install more with Quick add and switch from the menu at any time. MySQL data moves to the new series with a backup, and running Node.js, Python and Rust apps restart with the new version.
 - **Share** – publish any site on a public URL through Cloudflare Tunnel, random address or your own domain.
 - **Local by default** – Apache, MySQL and the other services listen on this computer only, so Windows Firewall doesn't ask about them. Allow access from other devices in Preferences when you need it.
 - **Tools** – built-in terminal, editor, listening-ports view, Procfile runner and cron jobs.
@@ -33,7 +33,7 @@ configure by hand, and the same folder layout on both operating systems.
 |---|---|
 | Web servers | Apache, Nginx |
 | Databases | MySQL, PostgreSQL, MongoDB, Redis, Memcached |
-| Languages | PHP, Node.js, Python, Go |
+| Languages | PHP, Node.js, Python, Go, Rust |
 | Tools | phpMyAdmin, Adminer, Mongo Express, Mailpit, PocketBase, Composer, Git, ffmpeg, cloudflared |
 
 ## Install

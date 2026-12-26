@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.19.1 - 2026-12-26
+
+### Added
+- Rust projects: any folder in `www` with a `Cargo.toml` runs from the Sites list, labeled Axum, Actix Web, Rocket, Poem, Warp or Rust. Build compiles a release binary, Dev runs `cargo run` and restarts when the code changes, and Start runs the last build. The app gets `HOST` and `PORT` and is shown on its site's domain, and Share works as for Node.js and Python.
+- Several programs in one Rust project, from a workspace, `[[bin]]` entries or `src/bin`, can run at the same time, each with its own badge, terminal tab, Stop and Restart. Dev all and Start all run them together. One of them is the domain program, which uses the site's port and domain; the others listen where their code says, for example a RADIUS server on UDP.
+- Rust in Quick add: the official toolchain with MinGW-w64, kept inside the Loala folder (about 1.8 GB, not part of the installer). Switch versions from Rust > Version; running Rust programs restart with the new version.
+- Axum in Quick app: a Rust web app with SQLx that creates its MySQL or PostgreSQL database and writes `DATABASE_URL` to `.env`.
+
+### Changed
+- Stop All and Exit also stop running Rust programs.
+
 ## 1.17.6 - 2026-12-26
 
 ### Added
